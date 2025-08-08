@@ -1,9 +1,8 @@
-# backend.tf
 terraform {
   backend "s3" {
-    bucket = "my-terraform-state"
-    key    = "terraform/state"
+    bucket = "139824164513bucket"
+    key    = "state"
     region = "us-east-1"
-    dynamodb_table = "terraform-lock"
+    dynamodb_table = "backend"
   }
 }
